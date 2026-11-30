@@ -20,7 +20,7 @@ I study the *"boomerang effect"*: lightning first increases with aerosol loading
 | Project | What it is |
 |---|---|
 | [music-genre-cnn](https://github.com/noamtish25/music-genre-cnn) | A CNN built from scratch in PyTorch that classifies audio (Mel-spectrograms) into Rock, Jazz, or Pop. **94% validation accuracy** on GTZAN, plus majority voting across slices for full songs. |
-| [High-latitude CME catalogue](https://github.com/noamtish25/O.-Khabarova-N.-Samara-N.Tishler-H.-Reshef-and-C.-Price.-Properties-of-Coronal-Mass-Ejections-) | A curated catalogue of high-latitude coronal mass ejections from 1996 to 2023 (SOHO/LASCO). It is the supporting data for the ApJ paper above. |
+| [High-latitude CME catalogue](https://github.com/noamtish25/O.-Khabarova-N.-Samara-N.Tishler-H.-Reshef-and-C.-Price.-Properties-of-Coronal-Mass-Ejections-) | A curated catalogue of high-latitude coronal mass ejections from 1996 to 2025 (SOHO/LASCO). It is the supporting data for the ApJ paper above. |
 
 #### 🧰 Tools I work with
 - **Languages & core:** Python · NumPy · pandas · xarray · Jupyter · Git
