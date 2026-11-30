@@ -26,4 +26,4 @@ I study the *"boomerang effect"*: lightning first increases with aerosol loading
 - **Languages & core:** Python · NumPy · pandas · xarray · Jupyter · Git
 - **Geospatial & satellite data:** h5py · netCDF4 · Cartopy · Google Earth Engine · EUMETSAT Data Store (eumdac) · Copernicus ADS
 - **ML & stats:** PyTorch · bootstrap / non-parametric statistics
-- **Data I know well:** MTG LI & FCI · MSG SEVIRI (LSA-SAF) · EarthCARE ATLID · CAMS EAC4 · GPM IMERG
+- **Data I know well:** MTG LI & FCI · MSG SEVIRI (LSA-SAF) · EarthCARE ATLID · CAMS EAC4 · Google Earth Engine
