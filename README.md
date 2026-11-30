@@ -1,7 +1,7 @@
 ### Hi, I'm Noam Tishler 👋
 
 **M.Sc. student in Geophysical, Atmospheric & Planetary Sciences at Tel Aviv University.**
-I use satellite remote sensing and machine learning to study how aerosols from fires and dust change thunderstorms and lightning.
+I use satellite remote sensing and atmospheric physics to study how aerosols from fires and change thunderstorms and lightning.
 
 ---
 
